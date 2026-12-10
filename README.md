@@ -1,4 +1,4 @@
-🎯 Conclusion
+
 
 This project demonstrates the application of Machine Learning regression techniques to predict food delivery times using real-world factors such as delivery distance, traffic conditions, weather, time of day, and courier experience.
 
